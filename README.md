@@ -35,21 +35,21 @@ rust-utils = "0.2"
 | [`stringcase`] | default | camel/snake/kebab conversion, acronym- and digit-segment aware |
 | [`stringutil`] | default | Lenient numeric/boolean parsing, JSON field-value rewriting |
 | [`sliceutil`] | default | Find family, intersection/difference/union, dedup, chunking |
-| [`sqlutil`] | 默认 | Lexical SQL masking (MaskSQL) and table extraction (ExtractTables) for PostgreSQL-flavored SQL |
+| [`sqlutil`] | default | Lexical SQL masking (MaskSQL) and table extraction (ExtractTables) for PostgreSQL-flavored SQL |
 | [`maputil`] | default | keys/values/merge/drop/filter |
 | [`mathutil`] | default | Statistics, hand-written Gaussian, Erfc/Ierfc |
 | [`sensitive`] | default | Sensitive-word filtering: trie longest-match, interspersed-char skipping, masking |
-| [`netutil`] | 默认 | SSRF protection (URL validation + blocked CIDRs + DNS resolve check), spoof-proof client IP via trusted proxy chain, tuned connection-pool HTTP agent |
+| [`netutil`] | default | SSRF protection (URL validation + blocked CIDRs + DNS resolve check), spoof-proof client IP via trusted proxy chain, tuned connection-pool HTTP agent |
 | [`pagination`] | default | Pagination offsets |
 | [`cryptocurrency`] | default | Crypto wallet address format validation |
 | [`currency`] | default | ISO 4217 two-layer unit conversion (minor/ledger units), typed `Money` with mismatch-safe arithmetic, exact-sum allocation, display formatting & parsing |
 | [`query_parser`] | `json` (for the JSON form) | Django-style `field__op` filter/sort parsing |
 | [`ddl_parser`] | default | MySQL `CREATE TABLE` parsing (hand-written lexer, zero deps) |
 | [`eventloop`] | default | Single-threaded priority event loop, with a frame-driven mode |
-| [`eventbus`] | 默认 | In-process event bus: subscribe/publish + middleware chain + multi-bus manager |
+| [`eventbus`] | default | In-process event bus: subscribe/publish + middleware chain + multi-bus manager |
 | [`aggregator`] | default | Relation backfill (lists/trees) + parallel executor + cached batch loader |
-| [`converter`] | 默认 | REST path / operationID → `resource:action` permission code |
-| [`authorizer`] | 默认 (`casbin`/`opa` engines via `authorizer-casbin`/`authorizer-opa`) | Authorization manager shell: Engine abstraction + noop/deny-all + built-in RBAC engine + casbin/OPA engines (fail-closed) |
+| [`converter`] | default | REST path / operationID → `resource:action` permission code |
+| [`authorizer`] | default (`casbin`/`opa` engines via `authorizer-casbin`/`authorizer-opa`) | Authorization manager shell: Engine abstraction + noop/deny-all + built-in RBAC engine + casbin/OPA engines (fail-closed) |
 | [`id`] | default (`uuid` optional) | Snowflake IDs, order IDs, machine codes (built-in SHA-256), UUID v4/v7 |
 | [`fsutil`] | default (`glob` optional) | File/path helpers |
 | [`dateutil`] | `chrono` | Day-granularity truncation, range checks |
